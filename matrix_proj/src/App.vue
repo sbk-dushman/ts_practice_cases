@@ -13,19 +13,30 @@ const getGroupD = computed(() => taskStore.getGroup(4))
 
 <template>
   <header>
-
+<h1> заголовок таба </h1>
   </header>
+<aside>
+  <nav>
+    <span>logo</span>
+      <ul>
+    <li> Пункт 1</li>
+     <li> Пункт 2</li>
+      <li> Пункт 3</li>
+  </ul>
+  </nav>
 
+</aside>
   <main>
+    контент таба
   <!-- <AppTest/> -->
-      <AppForm msg="You did it!" />
-      <AppMatrix  :groupA = getGroupA
+      <!-- <AppForm msg="You did it!" /> -->
+      <!-- <AppMatrix  :groupA = getGroupA
                   :groupB = getGroupB
                   :groupC = "getGroupC"
-                  :groupD = "getGroupD" />
-      <div class="wrapper">
+                  :groupD = "getGroupD" /> -->
+      <!-- <div class="wrapper">
 
-     </div>
+     </div> -->
 
 
   </main>

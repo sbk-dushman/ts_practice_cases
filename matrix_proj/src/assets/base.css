@@ -1,6 +1,20 @@
 /* color palette from <https://github.com/vuejs/theme> */
 :root {
-  --vt-c-white: #ffffff;
+--base-black: #0A0E18;
+ --base-sidebar: #0E1523;
+  --base-pn: #121A2A;
+  --base-card: #182235;
+  --base-border: #28354B;
+  --base-txt: #F3F6FF;
+ --base-sub-text:#91A0BA;
+--base-accent: #9B7CFF;
+--base-groupA: #FF777D;
+ --base-groupB: #9B7CFF;
+  --base-groupC:#FFCA75;
+  --base-groupD:#4DD7E8;
+        /* Шрифт Inter (системный fallback). */
+
+        --vt-c-white: #ffffff;
   --vt-c-white-soft: #f8f8f8;
   --vt-c-white-mute: #f2f2f2;
 
