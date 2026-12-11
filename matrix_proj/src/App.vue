@@ -4,6 +4,7 @@ import AppForm from './components/AppForm.vue';
 import AppMatrix from './components/AppMatrix.vue';
 // import AppTest from './components/AppTest.vue';
 import { useTasksStore } from '@/stores/task';
+import AppHeader from './components/AppHeader.vue';
     const taskStore=  useTasksStore();
 const getGroupA = computed(() => taskStore.getGroup(1));
 const getGroupB = computed(() => taskStore.getGroup(2));
@@ -12,10 +13,8 @@ const getGroupD = computed(() => taskStore.getGroup(4))
 </script>
 
 <template>
-  <header>
-<h1> заголовок таба </h1>
-  </header>
-<aside>
+
+<aside class="aside">
   <nav>
     <span>logo</span>
       <ul>
@@ -24,10 +23,12 @@ const getGroupD = computed(() => taskStore.getGroup(4))
       <li> Пункт 3</li>
   </ul>
   </nav>
-
 </aside>
+<AppHeader/>
   <main>
-    контент таба
+  <div class="">
+    <component :is="AppMatrix"></component>
+  </div>
   <!-- <AppTest/> -->
       <!-- <AppForm msg="You did it!" /> -->
       <!-- <AppMatrix  :groupA = getGroupA
@@ -43,12 +44,13 @@ const getGroupD = computed(() => taskStore.getGroup(4))
 </template>
 
 <style >
-:root{
 
-}
 *{
   padding: 0;
   margin: 0;
+}
+.aside{
+  padding: 20px;
 }
 ul{
   list-style-type: none;
