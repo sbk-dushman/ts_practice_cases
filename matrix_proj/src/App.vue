@@ -14,7 +14,10 @@ const getGroupD = computed(() => taskStore.getGroup(4))
 
 <template>
 
-<aside class="aside">
+
+  <AppHeader/>
+  <main class="main">
+    <aside class="aside">
   <nav>
     <span>logo</span>
       <ul>
@@ -24,11 +27,9 @@ const getGroupD = computed(() => taskStore.getGroup(4))
   </ul>
   </nav>
 </aside>
-<AppHeader/>
-  <main>
-  <div class="">
     <component :is="AppMatrix"></component>
-  </div>
+
+
   <!-- <AppTest/> -->
       <!-- <AppForm msg="You did it!" /> -->
       <!-- <AppMatrix  :groupA = getGroupA
